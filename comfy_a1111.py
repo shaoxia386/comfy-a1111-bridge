@@ -187,7 +187,7 @@ def guess_comfy_root() -> str:
                       os.path.join(drive, "AI", "ComfyUI")):
             if _looks_like_root(guess):
                 return guess
-    # 再浅扫两层：D:\ai生图\ComfyUI-aki-v3.2 这种
+    # 再浅扫两层：<某个盘>\<子目录>\ComfyUI-xxx 这种
     for drive in drives:
         try:
             with os.scandir(drive) as tops:
